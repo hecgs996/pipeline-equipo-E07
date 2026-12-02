@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0017",
+ "archivo": "OFI-0017.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Solicitud de documentacion de respaldo de reclamos atendidos en el segundo trimestre",
+  "cargo": null,
+  "emisor": null,
+  "entidad": "Financiera Pampa Azul DEMO S.A.",
+  "fecha": "2026-09-30",
+  "firmante": "ES EMO",
+  "numero_oficio": "0485-2026-ID/DCM",
+  "plazo_dias": null,
+  "referencia": "Carta N* 397-2026 de Financiera Pampa Azul DEMO S.A.",
+  "ruc": "20997462352"
+ },
+ "revision_humana": true
+}

@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0002",
+ "archivo": "OFI-0002.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Remision de reportes de tasas de interes y comisiones vigentes",
+  "cargo": null,
+  "emisor": null,
+  "entidad": "Seguros Vicuna DEMO S.A.",
+  "fecha": "2026-03-18",
+  "firmante": "D E M O",
+  "numero_oficio": "0955-2026-ID/DSF",
+  "plazo_dias": null,
+  "referencia": "Carta N* 099-2026 de Seguros Vicuna DEMO S.A.",
+  "ruc": "20995524318"
+ },
+ "revision_humana": true
+}
