@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0005",
+ "archivo": "OFI-0005.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": null,
+  "cargo": null,
+  "emisor": null,
+  "entidad": null,
+  "fecha": null,
+  "firmante": "D EM O",
+  "numero_oficio": null,
+  "plazo_dias": null,
+  "referencia": null,
+  "ruc": null
+ },
+ "revision_humana": true
+}

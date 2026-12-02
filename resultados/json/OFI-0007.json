@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0007",
+ "archivo": "OFI-0007.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Requerimiento de informacion sobre polizas colectivas emitidas en el semestre",
+  "cargo": null,
+  "emisor": null,
+  "entidad": "Seguros Vicuna DEMO S.A.",
+  "fecha": "2026-05-13",
+  "firmante": "D E MO",
+  "numero_oficio": "0070-2026-ID/DCM",
+  "plazo_dias": null,
+  "referencia": "Carta N* 333-2026 de Seguros Vicuna DEMO S.A.",
+  "ruc": "20995524318"
+ },
+ "revision_humana": true
+}
